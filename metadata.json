@@ -1,0 +1,6 @@
+{
+  "name": "Battery Symbol",
+  "description": "Real-time battery status, health statistics, history trends, scheduling, and device optimizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
